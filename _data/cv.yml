@@ -4,11 +4,14 @@
 - title: Professional Appointments
   type: time_table
   contents:
+    - title: Visiting Scholar
+      institution: Massachusetts Institute of Technology (MIT), Department of Nuclear Science and Engineering, Cambridge, MA, USA
+      year: 2026-Present
     - title: Research Fellow (Mechanical Engineering)
       institution: National University of Singapore (NUS), Department of Mechanical Engineering, Singapore
       year: 2024–Present
-      description: 
-       - <a href="https://discovery.nus.edu.sg/27910-hou-yi-chia/publications">Official NUS Profile</a>
+      description:
+        - <a href="https://discovery.nus.edu.sg/27910-hou-yi-chia/publications">Official NUS Profile</a>
 
 - title: Education
   type: time_table
@@ -21,37 +24,37 @@
         - 'Supervisor: <a href="https://cde.nus.edu.sg/me/staff/yan-wentao/">Assoc. Prof. Wentao Yan</a>'
         - 'Co-supervisor: <a href="https://cde.nus.edu.sg/me/staff/lee-heow-pueh/">Prof. Heow Pueh Lee</a>'
         - "President’s Graduate Fellowship (awarded by nomination)."
-        - 'CAP: 4.90/5.00'
+        - "CAP: 4.90/5.00"
     - title: Bachelor of Engineering (Honours), Aerospace Engineering
       institution: Nanyang Technological University (NTU), School of Mechanical and Aerospace Engineering, Singapore
       year: 2016–2020
       description:
-        - 'Honours (Highest Distinction); CGPA: 4.89/5.00.'
-        - 'C. N. Yang Scholars Programme with ASEAN Undergraduate Scholarship'
+        - "Honours (Highest Distinction); CGPA: 4.89/5.00."
+        - "C. N. Yang Scholars Programme with ASEAN Undergraduate Scholarship"
     - title: Overseas Final Year Project (OFYP)
       institution: University of Glasgow, Scotland, United Kingdom
-      year: '2019'
+      year: "2019"
       description:
         - 'Research project: <a href="https://dr.ntu.edu.sg/entities/publication/49465046-a0c4-48e1-b1ac-7070ae660802">Processing parameters and their effects on surface characteristics and material properties of selective laser-melted stainless steel</a>.'
-        - 'Host institution for undergraduate research project; degree awarded by Nanyang Technological University.'    
+        - "Host institution for undergraduate research project; degree awarded by Nanyang Technological University."
 
 - title: Selected Honours and Awards
   type: time_table
   contents:
     - title: PhD Research Excellence Award
       institution: National University of Singapore
-      year: '2024'
+      year: "2024"
     - title: NUSGS Research Incentive Award
       institution: National University of Singapore
       year: 2022–2024
     - title: Best Paper Award
       institution: Journal of Material Informatics
-      year: '2023'
+      year: "2023"
       description:
         - <a href="https://www.oaepublish.com/news/jmi.740">Awarded for the most cited, downloaded, and viewed article in the journal.</a>
     - title: Dean’s List (AY 2018/19)
       institution: Nanyang Technological University
-      year: '2018'
+      year: "2018"
       description:
         - <a href="https://www.ntu.edu.sg/media/docs/librariesprovider122/ug/dean's-list/dean's-list-names-webpage-ay2018-2019.pdf?sfvrsn=e00c71b0_4">Awarded to the top 5% of the Aerospace Engineering cohort.</a>
 
@@ -71,31 +74,30 @@
     - title: ASEAN Undergraduate Scholarship
       institution: Nanyang Technological University
       year: 2016–2020
-      description: 
-       - '<a href="https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship">Official scholarship information</a>'
+      description:
+        - '<a href="https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship">Official scholarship information</a>'
     - title: ASEAN Scholarship (APMOPS)
       institution: Hwa Chong Institution (Integrated Programme), Singapore
       year: 2010–2015
-
 
 - title: Invited Research Presentations
   type: time_table
   contents:
     - title: Research Presentation
       institution: Singapore Institute of Technology, Singapore
-      year: '2025'
+      year: "2025"
       description:
         - 4 November 2025
 
     - title: Research Presentation
       institution: Fraunhofer ILT, Aachen, Germany
-      year: '2023'
+      year: "2023"
       description:
         - 2 August 2023
 
     - title: Research Presentation
       institution: Fraunhofer IAPT, Hamburg, Germany
-      year: '2023'
+      year: "2023"
       description:
         - 31 July 2023
 
@@ -104,41 +106,40 @@
   contents:
     - title: "Unveiling gas-liquid metal reactions in additive manufacturing: High fidelity modeling validated with experiments"
       institution: "35th International Annual Solid Freeform Fabrication Symposium (SFF), Austin, Texas, USA"
-      year: '2024'
+      year: "2024"
 
     - title: "Modeling of gas-liquid metal reactions in additive manufacturing"
       institution: "International Conference on Computational Engineering and Sciences (ICCES), Singapore"
-      year: '2024'
+      year: "2024"
 
     - title: "Modeling of mass transfer of oxygen and its influence on molten pool dynamics during additive manufacturing"
       institution: "4th International Conference on Simulation for Additive Manufacturing (SIM-AM), Munich, Germany"
-      year: '2023'
+      year: "2023"
 
     - title: "Modeling of mass transfer of oxygen and its influence on molten pool dynamics during additive manufacturing"
       institution: "International Conference on Materials for Advanced Technologies (ICMAT), Singapore"
-      year: '2023'
+      year: "2023"
 
     - title: "Influence of oxygen content on melt pool dynamics in powder bed fusion"
       institution: "32nd Annual International Solid Freeform Fabrication Symposium (SFF), Virtual"
-      year: '2021'
+      year: "2021"
 
     - title: "Influence of oxygen content on melt pool dynamics in powder bed fusion"
       institution: "International Conference on Materials for Humanity (MH21), Virtual"
-      year: '2021'
-
+      year: "2021"
 
 - title: Academic Services
   type: time_table
-  contents: 
+  contents:
     - title: Journal Peer Reviewer
       institution: Academic Journals
-      year: '2022-Present'
-      description: 
-       - 'Additive Manufacturing'
-       - 'Advanced Engineering Materials'
-       - 'Journal of Alloy and Compounds'
-       - 'Journal of Optics and Laser Technologies'
-       - 'International Journal of Intelligent Systems'
+      year: "2022-Present"
+      description:
+        - "Additive Manufacturing"
+        - "Advanced Engineering Materials"
+        - "Journal of Alloy and Compounds"
+        - "Journal of Optics and Laser Technologies"
+        - "International Journal of Intelligent Systems"
 
 - title: Languages
   type: list

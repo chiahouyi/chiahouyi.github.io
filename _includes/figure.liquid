@@ -62,7 +62,7 @@
           {% endif %}
         "
       {% endif %}
-      {% if include.alt != nil or include.decorative %}
+      {% if include.alt != null or include.decorative %}
         alt="{{ include.alt | escape }}"
       {% endif %}
       {% if include.title %}
